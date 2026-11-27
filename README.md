@@ -74,7 +74,7 @@ Dashboard interaktif terdiri dari **2 halaman utama** dengan navigasi filter din
 ---
 
 ## 🔗 Project Links & Contact
-* 📊 **Interactive Power BI Dashboard:** [klik disini](#)
-* 💻 **SQL & Python Analytical Scripts:** [klik disini](#)
-* 📑 **Presentation Slide Deck (PDF):** [klik disini](#)
-* 💼 **LinkedIn:** [klik disini](#)
+* 📊 **Interactive Power BI Dashboard:** [klik disini](https://drive.google.com/file/d/1EDQ6u0SvOi2G95R8MI7DQRO8H_uEGFZx/view?usp=drive_link)
+* 💻 **SQL & Python Analytical Scripts:** [klik disini](https://drive.google.com/drive/folders/1ysa5wEobmQowWugya_QQP25yUxLeUcLk?usp=drive_link)
+* 📑 **Presentation Slide Deck (PDF):** [klik disini](https://docs.google.com/presentation/d/1pH0OQ_iCmDZ0uafetTfd3XMm_oV7ujF7/edit?usp=drive_link&ouid=113963515543284728138&rtpof=true&sd=true)
+* 💼 **LinkedIn:** [klik disini](https://www.linkedin.com/in/adhirayendra/)
