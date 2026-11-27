@@ -1,10 +1,8 @@
 # 📊 Customer Retention & RFM Analytics: Diagnosing 50.86% Churn & Revenue Concentration
 
-**Tools:** SQL (T-SQL) | Python (Pandas) | Power BI (DAX)  
-**Focus:** Customer Retention, RFM Segmentation, Cohort & Geographic Behavior  
-**Status:** Completed  
-
----
+![Tools](https://shields.io)
+![Focus](https://shields.io)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## 📌 Project Overview
 Analisis ini mengevaluasi perilaku belanja dan tingkat retensi pada dataset ritel internasional periode **2009–2011**, yang mencakup **5.881 pelanggan aktif** dengan total pendapatan kumulatif sebesar **$17,69 juta** (rata-rata nilai pelanggan **$3.007**).
