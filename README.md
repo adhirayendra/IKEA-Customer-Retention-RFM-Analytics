@@ -1,7 +1,9 @@
 # 📊 Customer Retention & RFM Analytics: Diagnosing 50.86% Churn & Revenue Concentration
 
-![Tools](https://shields.io)
-![Focus](https://shields.io)
+![Tools](https://img.shields.io/badge/Tools-SQL%20%7C%20Power%20BI-blue/python)
+![Focus](https://img.shields.io/badge/IKEA Customer Retention & RFM Analytics
+<img width="1610" height="158" alt="image" src="https://github.com/user-attachments/assets/740ff2b0-3e91-4043-872d-38b9f72c0e6a" />
+)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## 📌 Project Overview
